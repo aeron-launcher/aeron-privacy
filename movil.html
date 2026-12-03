@@ -6,7 +6,7 @@ main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:1.8rem;ma
 p,li{color:var(--fg)}ul{padding-left:1.3em}li{margin:.25em 0}code{background:var(--card);padding:.1em .35em;border-radius:4px;font-size:.92em}
 a{color:var(--acc);word-break:break-word}nav{display:flex;justify-content:flex-end;font-size:.9rem}nav a{color:var(--mut)}
 </style></head><body><main><nav><a href="movil-en.html">English</a> · <a href="index.html">App de la pantalla</a></nav><h1>Política de privacidad de AERON Mobile</h1>
-<p><strong>Fecha de entrada en vigor:</strong> 18 de noviembre de 2026.</p>
+<p><strong>Fecha de entrada en vigor:</strong> 3 de diciembre de 2026 (actualizada: funciones con IA, enlace con el coche, calendario, lo que suena y avisos al bajarte).</p>
 <p>AERON Mobile es la app del móvil que acompaña a la pantalla AERON del coche. Esta política explica qué datos usa, dónde se guardan y cuándo salen del móvil.</p>
 <h2>1. Lo esencial</h2>
 <ul><li>
@@ -22,15 +22,45 @@ Casi todo se guarda <strong>solo en tu móvil</strong>. Lo que sale, sale a serv
 </li><li>
 <strong>Dónde aparcaste</strong> y los viajes que grabes con el GPS del móvil.
 </li><li>
+<strong>La ruta de tus viajes</strong> (un punto de posición cada 10 segundos), para reproducirlos en el mapa. Viene del GPS del móvil o de tu pantalla AERON, si allí está encendido «Guardar la ruta de los viajes». En Más → Privacidad puedes elegir si se guarda y borrar todas las rutas; el resto de cada viaje se conserva.
+</li><li>
+<strong>La foto de la plaza:</strong> se queda en el móvil y se borra al aparcar en otro sitio.
+</li><li>
 <strong>Tus ajustes</strong> y las <strong>claves de servicios que tú configures</strong> (cifradas con el almacén de claves de Android).
 </li></ul>
 <h2>3. Cuándo salen datos del móvil</h2>
 <ul><li>
-<strong>Tu pantalla AERON:</strong> si la emparejas con el código QR, el móvil y la pantalla se comunican directamente por tu red wifi local, sin pasar por ningún servidor nuestro.
+<strong>Tu pantalla AERON (enlace directo, red local):</strong> si la emparejas con el código QR, el móvil y la pantalla se comunican directamente por tu red wifi local, cifrado y solo entre los dos, sin pasar por ningún servidor nuestro. Intercambian lo que actives:
+<ul><li>
+los viajes del coche (y la ruta solo si «Guardar la ruta» está encendido);
 </li><li>
-<strong>AERON Centro (opcional):</strong> si lo instalas en tu ordenador y lo conectas, el móvil habla con él a través de tu propia red privada (Tailscale). Recibe tus consultas, viajes, la voz que grabes para reconocerla y los datos del enlace.
+el destino que compartas desde otra app;
+</li><li>
+los avisos al bajarte;
+</li><li>
+los recordatorios que mandes al coche;
+</li><li>
+las órdenes del mando;
+</li><li>
+las respuestas de IA hechas en el móvil para la pantalla del coche, y «Tu semana al volante», que si no usas IA se calcula en el móvil y llega marcada «Calculado en el móvil»;
+</li><li>
+las copias de seguridad completas de la pantalla, cifradas con la contraseña que pusiste en el coche (el móvil no puede leerlas).
+</li></ul>
+</li><li>
+<strong>AERON Centro (opcional):</strong> si lo instalas en tu ordenador y lo conectas, el móvil habla con él a través de tu propia red privada (Tailscale). Recibe tus consultas, viajes (con su ruta, si la guardas), la voz que grabes para reconocerla y los datos del enlace.
 </li><li>
 <strong>Tiempo (Open-Meteo):</strong> solo si lo aceptas. Se envía tu zona aproximada (latitud y longitud redondeadas a unos 11 km) a <code>api.open-meteo.com</code>.
+</li><li>
+<strong>Funciones con IA (fotos y textos):</strong> si usas una función con IA (foto al testigo, papeles y tickets, aparcamiento, tema desde una foto, planificar el viaje, tu semana al volante), la foto o el texto se mandan SOLO a la vía que elijas en Más → Inteligencia artificial:
+<ul><li>
+<strong>IA en el móvil:</strong> no sale del móvil.
+</li><li>
+<strong>Tu clave de IA:</strong> va al proveedor que hayas elegido (Anthropic, OpenAI o Google), con tu clave y según sus condiciones.
+</li><li>
+<strong>AERON Centro:</strong> va a tu ordenador. Si allí usas Claude, también a Anthropic.
+</li><li>
+La primera vez que una función manda una foto a una vía, te lo preguntamos. Cada respuesta de IA va marcada como tal, y puedes reportarla.
+</li></ul>
 </li><li>
 <strong>Asistente con IA:</strong> solo si configuras tu propia clave. La conversación reciente se envía al proveedor que elijas (Anthropic, OpenAI o Google Gemini).
 <ul><li>
@@ -44,6 +74,12 @@ Cada proveedor los trata según su propia política.
 <strong>Servicios de Google del móvil:</strong> el reconocimiento de voz del sistema, el lector de códigos QR y la voz del sistema los gestiona Google, según la configuración de tu móvil.
 </li><li>
 <strong>Google Maps:</strong> al pedir que te lleve al coche, el destino pasa a la app de mapas.
+</li><li>
+<strong>Calendario (opcional, apagado de serie):</strong> con «Mandar mi próxima cita al coche» encendido, el móvil lee tu calendario y manda a tu coche solo el título, la hora y la dirección de la próxima cita de las 24 horas siguientes. Nada más del calendario sale del móvil.
+</li><li>
+<strong>«Sigue escuchando en el coche» (opcional, apagado de serie):</strong> con el interruptor encendido, el móvil mira qué suena en él (la app, el título, el artista y por dónde va) para ofrecerte seguir en tu coche. <strong>No lee el contenido de tus notificaciones</strong> ni guarda un historial de lo que escuchas: solo lo último (app, título y artista), que espera en el móvil como mucho 30 minutos hasta llegar a tu coche emparejado por la red local. El coche recuerda el último título que te ofreció, para no repetírtelo. Al revés, cuando aparcas, el coche puede mandar al móvil lo que sonaba en él para que sigas allí.
+</li><li>
+<strong>Avisos al bajarte con la app cerrada (opcional, apagado de serie):</strong> si lo enciendes y eliges cuál es el Bluetooth de tu coche, el móvil nota cuándo se desconecta de ese aparato y se despierta unos minutos para pedirle a tu coche, por la red local, lo que te quiera decir (algo abierto, un aviso o un vencimiento) y enseñártelo como notificación. No se usa para saber dónde estás, no se mira ningún otro aparato Bluetooth y no se envía nada a ningún sitio más que a tu coche emparejado.
 </li></ul>
 <h2>4. Permisos que pide y para qué</h2>
 <ul><li>
@@ -53,7 +89,13 @@ Cada proveedor los trata según su propia política.
 </li><li>
 <strong>Micrófono:</strong> las órdenes de voz al asistente.
 </li><li>
-<strong>Notificaciones:</strong> los recordatorios, el aviso de viaje terminado y los resúmenes.
+<strong>Notificaciones:</strong> los recordatorios, el aviso de viaje terminado, los avisos al bajarte y los resúmenes.
+</li><li>
+<strong>Calendario (solo lectura):</strong> solo si enciendes «Mandar mi próxima cita al coche»; se pide al encenderlo.
+</li><li>
+<strong>Acceso a notificaciones:</strong> solo si enciendes «Sigue escuchando en el coche», para saber qué suena; se pide al encenderlo y se retira en los ajustes de Android.
+</li><li>
+<strong>Dispositivos cercanos (Bluetooth):</strong> solo si enciendes «Avisos al bajarte», para saber cuándo el móvil se desconecta del Bluetooth de tu coche. No se usa para saber dónde estás.
 </li><li>
 <strong>Servicio «AERON conectado»:</strong>
 <ul><li>

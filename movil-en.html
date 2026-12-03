@@ -6,7 +6,7 @@ main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:1.8rem;ma
 p,li{color:var(--fg)}ul{padding-left:1.3em}li{margin:.25em 0}code{background:var(--card);padding:.1em .35em;border-radius:4px;font-size:.92em}
 a{color:var(--acc);word-break:break-word}nav{display:flex;justify-content:flex-end;font-size:.9rem}nav a{color:var(--mut)}
 </style></head><body><main><nav><a href="movil.html">Español</a> · <a href="en.html">Display app</a></nav><h1>AERON Mobile Privacy Policy</h1>
-<p><strong>Effective date:</strong> 18 November 2026.</p>
+<p><strong>Effective date:</strong> 3 December 2026 (updated: AI features, link with the car, calendar, what's playing and alerts when you get out).</p>
 <p>AERON Mobile is the phone app that goes with the AERON car display. This policy explains what data it uses, where it is stored and when it leaves the phone.</p>
 <h2>1. The essentials</h2>
 <ul><li>
@@ -22,15 +22,45 @@ Almost everything is stored <strong>only on your phone</strong>. Data only leave
 </li><li>
 <strong>Where you parked</strong>, and the trips you record with the phone's GPS.
 </li><li>
+<strong>Your trip routes</strong> (one position point every 10 seconds), so you can replay trips on the map. They come from the phone's GPS, or from your AERON display if "Save the route of your journeys" is on there. In More → Privacy ("Save the route of your trips") you can choose whether routes are saved and delete them all; the rest of each trip is kept.
+</li><li>
+<strong>Photo of the parking space:</strong> stays on the phone and is deleted when you park somewhere else.
+</li><li>
 <strong>Your settings</strong>, and the <strong>keys for services you set up</strong> (encrypted with the Android Keystore).
 </li></ul>
 <h2>3. When data leaves the phone</h2>
 <ul><li>
-<strong>Your AERON display:</strong> if you pair them with the QR code, the phone and the display talk directly over your local Wi-Fi. Nothing goes through any server of ours.
+<strong>Your AERON display (direct link, local network):</strong> if you pair them with the QR code, the phone and the display talk directly over your local Wi-Fi, encrypted and only between the two of them. Nothing goes through any server of ours. They exchange what you switch on:
+<ul><li>
+the car's trips (the route only if "Save the route" is on);
 </li><li>
-<strong>AERON Centro (optional):</strong> if you install it on your computer and connect it, the phone talks to it over your own private network (Tailscale). Centro receives your questions, your trips, the voice you record (for speech recognition) and the link data.
+a destination you share from another app;
+</li><li>
+alerts when you get out;
+</li><li>
+reminders you send to the car;
+</li><li>
+remote-control commands;
+</li><li>
+AI answers made on the phone for the car's screen, and "Your week behind the wheel", which is worked out on the phone if you don't use AI and arrives labelled "Worked out on the phone";
+</li><li>
+full backups of the screen, encrypted with the password you set in the car (the phone can't read them).
+</li></ul>
+</li><li>
+<strong>AERON Centro (optional):</strong> if you install it on your computer and connect it, the phone talks to it over your own private network (Tailscale). Centro receives your questions, your trips (with their route, if you save it), the voice you record (for speech recognition) and the link data.
 </li><li>
 <strong>Weather (Open-Meteo):</strong> only if you agree. Your approximate area is sent to <code>api.open-meteo.com</code>: latitude and longitude rounded to about 11 km.
+</li><li>
+<strong>AI features (photos and text):</strong> when you use an AI feature (warning-light photo, documents and receipts, parking, colour from a photo, plan the trip, your week behind the wheel), the photo or text goes ONLY to the option you choose in More → Artificial intelligence:
+<ul><li>
+<strong>On-phone AI:</strong> never leaves the phone.
+</li><li>
+<strong>Your AI key:</strong> goes to the provider you picked (Anthropic, OpenAI or Google), with your key and under their terms.
+</li><li>
+<strong>AERON Centro:</strong> goes to your computer. If you use Claude there, also to Anthropic.
+</li><li>
+The first time a feature sends a photo to an option, we ask you. Every AI answer is labelled as such, and you can report it.
+</li></ul>
 </li><li>
 <strong>AI assistant:</strong> only if you set up your own key. The recent conversation is sent to the provider you choose (Anthropic, OpenAI or Google Gemini).
 <ul><li>
@@ -44,6 +74,12 @@ Each provider handles the data under its own policy.
 <strong>Google services on your phone:</strong> Google handles the system speech recognition, the QR code scanner and the system voice, according to your phone's settings.
 </li><li>
 <strong>Google Maps:</strong> when you ask to be guided to your car, the destination is handed to the maps app.
+</li><li>
+<strong>Calendar (optional, off by default):</strong> with "Send my next appointment to the car" on, the phone reads your calendar and sends your car only the title, time and address of the next appointment in the coming 24 hours. Nothing else from your calendar leaves the phone.
+</li><li>
+<strong>"Keep listening in the car" (optional, off by default):</strong> with the switch on, the phone checks what's playing on it (the app, title, artist and how far in) so it can offer to carry on in your car. <strong>It never reads the content of your notifications</strong> and doesn't keep a history of what you listen to: only the latest item (app, title and artist), which waits on the phone for at most 30 minutes until it reaches your paired car over the local network. The car remembers the last title it offered you, so it doesn't offer it again. The other way round, when you park, the car can send the phone what was playing so you can carry on there.
+</li><li>
+<strong>Alerts when you get out, even with the app closed (optional, off by default):</strong> if you switch it on and pick which Bluetooth device is your car, the phone notices when it disconnects from that device and wakes up for a few minutes to ask your car, over the local network, for anything it wants to tell you (something left open, a warning or something due) and shows it as a notification. It is never used to work out where you are, no other Bluetooth device is looked at, and nothing is sent anywhere except to your paired car.
 </li></ul>
 <h2>4. Permissions it asks for, and why</h2>
 <ul><li>
@@ -53,7 +89,13 @@ Each provider handles the data under its own policy.
 </li><li>
 <strong>Microphone:</strong> voice commands for the assistant.
 </li><li>
-<strong>Notifications:</strong> reminders, trip-finished alerts and summaries.
+<strong>Notifications:</strong> reminders, trip-finished alerts, alerts when you get out and summaries.
+</li><li>
+<strong>Calendar (read-only):</strong> only if you turn on "Send my next appointment to the car"; it is requested when you switch it on.
+</li><li>
+<strong>Notification access:</strong> only if you turn on "Keep listening in the car", to know what's playing; it is requested when you switch it on and can be removed in Android settings.
+</li><li>
+<strong>Nearby devices (Bluetooth):</strong> only if you turn on "Alerts when you get out", to know when the phone disconnects from your car's Bluetooth. It is never used to work out where you are.
 </li><li>
 <strong>"AERON connected" service:</strong>
 <ul><li>

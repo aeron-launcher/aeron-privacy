@@ -6,7 +6,7 @@ main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:1.8rem;ma
 p,li{color:var(--fg)}ul{padding-left:1.3em}li{margin:.25em 0}code{background:var(--card);padding:.1em .35em;border-radius:4px;font-size:.92em}
 a{color:var(--acc);word-break:break-word}nav{display:flex;justify-content:flex-end;font-size:.9rem}nav a{color:var(--mut)}
 </style></head><body><main><nav><a href="index.html">Español</a> · <a href="movil-en.html">Phone app</a></nav><h1>AERON Privacy Policy</h1>
-<p><strong>Effective date:</strong> 27 November 2026 (updated: Notification Centre).</p>
+<p><strong>Effective date:</strong> 3 December 2026 (updated: what comes from the phone over the direct link).</p>
 <p>AERON is a home screen (launcher) for Android car displays. This policy explains what data the app uses, where it is stored and when it leaves the device.</p>
 <h2>1. The essentials</h2>
 <ul><li>
@@ -39,7 +39,7 @@ In <strong>Settings → Privacy</strong> you can see what AERON knows, control e
 </li><li>
 <strong>AERON Centro (optional):</strong> if you install it on your computer and connect it, the AI assistant and other features talk to your computer over your own network.
 <ul><li>
-If you also turn on "Send my trip summary to my phone" (off by default), trip figures are sent to your computer: distance, duration, speeds and temperatures. No route and no position are sent.
+If you also turn on "Send my trip summary to my phone" (off by default), trip figures are sent to your computer: distance, duration, speeds and temperatures. The route is only sent if you also turn on "Save the route of your journeys" (off by default): one position point every 10 seconds, so you can replay the trip on your phone. The route only goes to your computer and your phone.
 </li><li>
 Nothing goes through any server of ours.
 </li></ul>
@@ -47,6 +47,8 @@ Nothing goes through any server of ours.
 <strong>Speech recognition:</strong> what you say is processed by the speech recognition service set up in Android, which may process the audio off the device. AERON only receives the text.
 </li><li>
 <strong>Maps:</strong> the map piece uses the Google Maps SDK, which is covered by Google's policy.
+</li><li>
+<strong>Trip cost:</strong> when you ask how much it costs to get somewhere by name ("how much does it cost to go to Valencia?"), AERON asks Android's location service (usually Google's) where that place is. Only the name of the destination is sent, never the car's position.
 </li><li>
 <strong>Android backup:</strong> if you have Android backup turned on, your device may save AERON's settings (for example, units, theme or the home screen) to your Google account so they can be restored if you reinstall. Your keys, messages, contacts, locations, trips, car records and connections are never copied.
 </li><li>
@@ -56,7 +58,12 @@ Nothing goes through any server of ours.
 </li></ul>
 <h2>4. Data between your devices</h2>
 <ul><li>
-<strong>AERON phone app:</strong> if you pair it with the display using a QR code, the two talk directly over your local Wi-Fi. Nothing goes through any server of ours.
+<strong>AERON phone app:</strong> if you pair it with the display using a QR code, the two talk directly over your local Wi-Fi, encrypted. Nothing goes through any server of ours. Only what you switch on is exchanged:
+<ul><li>
+from the phone to the display: destinations you share, reminders, your next appointment (title, time and address), what was playing on the phone so you can carry on listening, remote-control commands and notes made on the phone for the tray (a rough diagnosis or "Your week behind the wheel"), labelled "AI response" or "Worked out on the phone", which expire after 7 days;
+</li><li>
+from the display to the phone: trips (the route only if "Save the route" is on), alerts when you get out, what was playing when you parked, and full backups, encrypted with the password you set (the phone can't read them).
+</li></ul>
 </li><li>
 <strong>Co-pilot mode:</strong> AERON serves a page on your local network. Only someone who scans the code shown on the display can open it.
 </li><li>

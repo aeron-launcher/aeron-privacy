@@ -6,7 +6,7 @@ main{max-width:760px;margin:0 auto;padding:32px 16px 64px}h1{font-size:1.8rem;ma
 p,li{color:var(--fg)}ul{padding-left:1.3em}li{margin:.25em 0}code{background:var(--card);padding:.1em .35em;border-radius:4px;font-size:.92em}
 a{color:var(--acc);word-break:break-word}nav{display:flex;justify-content:flex-end;font-size:.9rem}nav a{color:var(--mut)}
 </style></head><body><main><nav><a href="en.html">English</a> · <a href="movil.html">App del móvil</a></nav><h1>Política de privacidad de AERON</h1>
-<p><strong>Fecha de entrada en vigor:</strong> 27 de noviembre de 2026 (actualizada: Centro de avisos).</p>
+<p><strong>Fecha de entrada en vigor:</strong> 3 de diciembre de 2026 (actualizada: lo que llega del móvil por el enlace directo).</p>
 <p>AERON es una pantalla de inicio (launcher) para pantallas de coche Android. Esta política explica qué datos usa la app, dónde se guardan y cuándo salen del aparato.</p>
 <h2>1. Lo esencial</h2>
 <ul><li>
@@ -37,11 +37,13 @@ En <strong>Ajustes → Privacidad</strong> ves qué sabe AERON, controlas cada e
 <ul><li>
 <strong>Tiempo (Open-Meteo):</strong> solo si lo aceptas (viene apagado). Tu ubicación aproximada, con unos 1 km de precisión, se envía a <code>api.open-meteo.com</code> cada 15 minutos mientras AERON está abierto, para mostrar el tiempo.
 </li><li>
-<strong>AERON Centro (opcional):</strong> si lo instalas en tu ordenador y lo conectas, el asistente con IA y otras funciones hablan con tu ordenador a través de tu red. Si activas «Enviar el resumen de mis viajes al móvil» (viene apagado), se envían a tu ordenador cifras del viaje: distancia, duración, velocidades y temperaturas, sin ruta ni posición. Nada pasa por ningún servidor nuestro.
+<strong>AERON Centro (opcional):</strong> si lo instalas en tu ordenador y lo conectas, el asistente con IA y otras funciones hablan con tu ordenador a través de tu red. Si activas «Enviar el resumen de mis viajes al móvil» (viene apagado), se envían a tu ordenador cifras del viaje: distancia, duración, velocidades y temperaturas. La ruta solo se envía si además enciendes «Guardar la ruta de los viajes» (viene apagado): es un punto de posición cada 10 segundos, para reproducir el viaje en tu móvil. La ruta solo va a tu ordenador y a tu móvil. Nada pasa por ningún servidor nuestro.
 </li><li>
 <strong>Reconocimiento de voz:</strong> lo que dices lo procesa el servicio de reconocimiento que tenga configurado Android, que puede tratar el audio fuera del aparato. AERON solo recibe el texto.
 </li><li>
 <strong>Mapas:</strong> la pieza de mapa usa el SDK de Google Maps, sujeto a la política de Google.
+</li><li>
+<strong>Coste del viaje:</strong> cuando preguntas cuánto cuesta ir a un sitio dicho por su nombre («¿cuánto me cuesta ir a Valencia?»), AERON pide al servicio de ubicación de Android (normalmente de Google) dónde está ese sitio. Solo se envía el nombre del destino, nunca la posición del coche.
 </li><li>
 <strong>Copia de seguridad de Android:</strong> si tienes activada la copia de seguridad de Android, tu aparato puede guardar en tu cuenta de Google los ajustes de AERON (por ejemplo, unidades, tema o la pantalla de inicio) para restaurarlos al reinstalar. Nunca se copian tus claves, mensajes, contactos, ubicaciones, viajes, registros del coche ni conexiones.
 </li><li>
@@ -51,7 +53,12 @@ En <strong>Ajustes → Privacidad</strong> ves qué sabe AERON, controlas cada e
 </li></ul>
 <h2>4. Datos entre tus aparatos</h2>
 <ul><li>
-<strong>App AERON del móvil:</strong> si la emparejas con la pantalla, se comunican directamente por tu red wifi local, con un emparejamiento por código QR. No pasan por ningún servidor nuestro.
+<strong>App AERON del móvil:</strong> si la emparejas con la pantalla, se comunican directamente por tu red wifi local, cifrado y con un emparejamiento por código QR. No pasan por ningún servidor nuestro. Solo viaja lo que actives:
+<ul><li>
+del móvil a la pantalla: destinos que compartas, recordatorios, tu próxima cita (título, hora y dirección), lo que sonaba en el móvil para seguir escuchándolo, las órdenes del mando y las notas hechas en el móvil para la bandeja (un diagnóstico orientativo o «Tu semana al volante»), marcadas «Respuesta de IA» o «Calculado en el móvil», que caducan a los 7 días;
+</li><li>
+de la pantalla al móvil: los viajes (y la ruta solo si «Guardar la ruta» está encendido), los avisos al bajarte, lo que sonaba al aparcar y las copias de seguridad completas, cifradas con la contraseña que pongas (el móvil no puede leerlas).
+</li></ul>
 </li><li>
 <strong>Modo copiloto:</strong> sirve una página en tu red local que solo puede abrir quien escanea el código de la pantalla.
 </li><li>
